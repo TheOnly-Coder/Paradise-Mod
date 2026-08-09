@@ -1,0 +1,13 @@
+{
+  "type": "paradisemod:paradise_type",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "layers": [
+        {"height": 1, "block": "minecraft:bedrock"},
+        {"height": 12, "block": "paradisemod:parastone"}
+      ],
+      "biome": "minecraft:the_end"
+    }
+  }
+}

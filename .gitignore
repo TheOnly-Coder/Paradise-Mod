@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!build/libs/
+run/
+run-data/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.eclipse/
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.jar.input
+*.jar.sha1
+tmp/
